@@ -24,25 +24,27 @@ primeira vez, começa pelos **Primeiros passos**.
 3. [Ecrã inicial](ecra-inicial.md): separadores, «Continuar a ver», pesquisa, botões do topo.
 4. [Leitor de filmes e séries](leitor.md): gestos, botões, áudio e legendas, luminosidade.
 5. [Ao Vivo: canais](ao-vivo.md): configurar a lista M3U, as categorias, o EPG e o leitor de canais.
-6. [Secção Pais](seccao-pais.md): filmes e séries só para adultos, protegidos com PIN.
-7. [Tempo diário](tempo-diario.md): o que acontece quando o tempo acaba e como dar mais.
+6. [YouTube](youtube.md): vídeos do YouTube em português de Portugal (lista do Canal Bué e canais escolhidos por ti).
+7. [Secção Pais](seccao-pais.md): filmes e séries só para adultos, protegidos com PIN.
+8. [Tempo diário](tempo-diario.md): o que acontece quando o tempo acaba e como dar mais.
 
 ### Área dos pais (menu lateral)
-8. [Visão geral da área dos pais](area-dos-pais.md)
-9. [⬇️ Adicionar vídeos: Wi-Fi](adicionar-wifi.md): enviar vídeos do computador pelo browser.
-10. [⬇️ Adicionar vídeos: torrent](adicionar-torrent.md): ficheiros .torrent, links, MEGA e magnet.
-11. [📁 Pastas](pastas.md): escolher, criar e remover pastas, cartão SD e pen USB.
-12. [🎞️ Biblioteca](biblioteca.md): atualizar e voltar a pedir a informação.
-13. [📡 Ao Vivo (definições)](ao-vivo.md#definições-área-dos-pais---ao-vivo)
-14. [🌐 TMDB](tmdb.md): chave, línguas e o que fazer quando um filme não é reconhecido.
-15. [👧 Perfis](perfis.md): perfis, avatares, limite diário, limpar o que já viu.
-16. [🎨 Aparência](aparencia.md): tema claro, escuro ou automático.
-17. [🔒 Segurança](seguranca.md): PIN e modo quiosque (bloqueio total por ADB).
-18. [⬆️ Atualizações](atualizacoes.md): como a app se atualiza.
-19. [ℹ️ Sobre](sobre.md)
+9. [Visão geral da área dos pais](area-dos-pais.md)
+10. [⬇️ Adicionar vídeos: Wi-Fi](adicionar-wifi.md): enviar vídeos do computador pelo browser.
+11. [⬇️ Adicionar vídeos: torrent](adicionar-torrent.md): ficheiros .torrent, links, MEGA e magnet.
+12. [📁 Pastas](pastas.md): escolher, criar e remover pastas, cartão SD e pen USB.
+13. [🎞️ Biblioteca](biblioteca.md): atualizar e voltar a pedir a informação.
+14. [📡 Ao Vivo (definições)](ao-vivo.md#definições-área-dos-pais---ao-vivo)
+15. [▶️ YouTube (definições)](youtube.md#configurar-na-área-dos-pais): lista do Canal Bué, canais, chave da API.
+16. [🌐 TMDB](tmdb.md): chave, línguas e o que fazer quando um filme não é reconhecido.
+17. [👧 Perfis](perfis.md): perfis, avatares, limite diário, limpar o que já viu.
+18. [🎨 Aparência](aparencia.md): tema claro, escuro ou automático.
+19. [🔒 Segurança](seguranca.md): PIN e modo quiosque (bloqueio total por ADB).
+20. [⬆️ Atualizações](atualizacoes.md): como a app se atualiza.
+21. [ℹ️ Sobre](sobre.md)
 
 ### Problemas
-20. [Perguntas frequentes e resolução de problemas](problemas.md)
+22. [Perguntas frequentes e resolução de problemas](problemas.md)
 
 ## Resumo rápido da configuração
 
@@ -54,6 +56,7 @@ primeira vez, começa pelos **Primeiros passos**.
 | Chave do TMDB (capas e sinopses) | Área dos pais → 🌐 TMDB | Não, mas recomendado |
 | Outros perfis e limite diário | Área dos pais → 👧 Perfis | Não |
 | Canais ao vivo | Área dos pais → 📡 Ao Vivo | Não |
+| Vídeos do YouTube em português de Portugal | Área dos pais → ▶️ YouTube | Não |
 | Filmes e séries só para adultos | Pasta `Pais` (ver Secção Pais) | Não |
 | Impedir a criança de sair da app | Área dos pais → 🔒 Segurança | Não, mas recomendado |
 | Autorizar a instalação de atualizações | Área dos pais → ⬆️ Atualizações | Só na primeira atualização |

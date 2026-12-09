@@ -22,6 +22,7 @@ seletor de pastas e as definições do Android. Volta a ligar-se quando sais.
 | 📁 Pastas | Escolher, criar e remover as pastas dos vídeos | [Pastas](pastas.md) |
 | 🎞️ Biblioteca | Contagem dos vídeos, atualizar, pedir tudo outra vez ao TMDB | [Biblioteca](biblioteca.md) |
 | 📡 Ao Vivo | Link da lista de canais, pré-buffer, categorias | [Ao Vivo](ao-vivo.md) |
+| ▶️ YouTube | Lista do Canal Bué, canais e playlists do YouTube, chave da API | [YouTube](youtube.md) |
 | 🌐 TMDB | Chave, línguas, resultado da identificação | [TMDB](tmdb.md) |
 | 👧 Perfis | Perfis, avatares, limite diário, limpar o que já viu | [Perfis](perfis.md) |
 | 🎨 Aparência | Tema claro, escuro ou automático | [Aparência](aparencia.md) |

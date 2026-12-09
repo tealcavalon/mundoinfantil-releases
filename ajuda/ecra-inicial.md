@@ -17,8 +17,9 @@
 | **🎬 Filmes** | Grelha dos filmes. |
 | **📺 Séries** | Grelha das séries. |
 | **📡 Ao Vivo** | Canais de TV. Só aparece se houver um link de lista configurado ([Ao Vivo](ao-vivo.md)). |
+| **▶️ YouTube** | Vídeos do YouTube em português de Portugal, por canal. Só aparece se estiver ligado na área dos pais ([YouTube](youtube.md)). |
 | **🔒 Pais** | Filmes e séries para adultos. Só aparece se houver vídeos na pasta `Pais`. Pede sempre o PIN ([Secção Pais](seccao-pais.md)). |
-| **🔍 Procurar** | Abre uma caixa de pesquisa por nome, no separador em que se está (filmes, séries ou canais). O ✕ fecha-a e limpa a pesquisa. |
+| **🔍 Procurar** | Abre uma caixa de pesquisa por nome, no separador em que se está (filmes, séries, canais ou vídeos do YouTube). O ✕ fecha-a e limpa a pesquisa. |
 | **🔄 Atualizar** | Volta a ler as pastas: encontra vídeos novos e retira os que já não existem. Não precisa de PIN. Enquanto corre, há uma barra de progresso e uma mensagem. |
 | **🔒 (cadeado)** | Entra na **área dos pais**. Pede o PIN. |
 
