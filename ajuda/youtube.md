@@ -91,8 +91,8 @@ O limite gratuito da Google (10 000 unidades por dia) chega bem: atualizar um ca
 
 ### Vídeos que não abrem
 
-* Se um vídeo foi **apagado, ficou privado** ou o autor **não deixa vê-lo fora do YouTube**, aparece «Este vídeo já
-  não se pode ver aqui» e a app passa ao seguinte. Esse vídeo **deixa de aparecer** neste aparelho.
+* Se um vídeo foi **apagado, ficou privado**, **não está disponível no país** ou o autor **não deixa vê-lo fora do YouTube**, aparece «Este vídeo não
+  está disponível» e a app passa ao seguinte ao fim de 3 segundos. Esse vídeo **deixa de aparecer** neste aparelho.
 * Sem internet aparece «Não foi possível abrir este vídeo. Verifica a ligação à internet.» com o botão
   **«Tentar outra vez»**.
 
