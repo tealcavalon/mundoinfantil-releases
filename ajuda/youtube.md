@@ -81,6 +81,17 @@ O limite gratuito da Google (10 000 unidades por dia) chega bem: atualizar um ca
 
 * Abre em ecrã inteiro e o vídeo começa logo. Os botões do leitor (pausa, avançar, legendas) são os do YouTube.
 * **←** (canto de cima, à esquerda) ou o botão Voltar do aparelho: volta à lista.
+* **Gestos**, como nos filmes e séries:
+
+  | Gesto | O que faz |
+  |---|---|
+  | **Deslizar de baixo para cima** | Abre o painel «Mais vídeos» (ver abaixo). |
+  | **Deslizar de cima para baixo** (com o painel aberto) | Fecha o painel. |
+  | **Deslizar da esquerda para a direita** | Mostra, à esquerda, o **título, o canal e a duração** do vídeo, sem o parar. |
+  | **Deslizar da direita para a esquerda** | Fecha essa informação ou, se ela não estiver aberta, **volta à lista**. |
+
+  Os deslizes para os lados não contam na faixa de baixo do vídeo, onde fica a barra de tempo do YouTube (para se
+  poder arrastá-la). Os toques simples e duplos são os do próprio leitor do YouTube.
 * **Deslizar o dedo para cima** sobre o vídeo, ou o botão **︿ Mais vídeos** (canto de cima, à direita): abre em baixo o painel com **os vídeos do mesmo canal**, numa fila
   que desliza para o lado, com o vídeo atual destacado («▶ A ver agora»), como nos filmes e séries. Toca num vídeo para
   o ver. O painel fecha a deslizar para baixo, com um toque fora dele, com o botão Voltar ou sozinho ao fim de 3 segundos sem toques.
