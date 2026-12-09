@@ -3,7 +3,7 @@
 [← Índice](README.md)
 
 O separador **▶️ YouTube** mostra vídeos do YouTube **só em português de Portugal**, escolhidos por adultos.
-Só aparece no ecrã inicial **depois de o ligares** na área dos pais.
+Vem **ligado por defeito** (com a Lista TealcAvalon); some do ecrã inicial se desligares a lista e não houver canais acrescentados por ti.
 
 Os vídeos **não são descarregados**: veem-se no **leitor oficial do YouTube**, dentro da app. Por isso:
 
@@ -17,11 +17,12 @@ Há duas fontes, e podem usar-se as duas ao mesmo tempo:
 
 | Fonte | O que é | Precisa de chave? |
 |---|---|---|
-| **Lista do Canal Bué** | Milhares de desenhos animados e canções em português de Portugal, de centenas de canais, escolhidos à mão pela equipa do [Canal Bué](https://canalbue.pt/), que autorizou o uso da lista. Não entram dobragens do Brasil, Shorts nem diretos. | Não |
+| **Lista TealcAvalon** (ligada por defeito) | Milhares de desenhos animados e canções em português de Portugal, de centenas de canais, escolhidos à mão. Curadoria do [Canal Bué](https://canalbue.pt/), usada com autorização. Não entram dobragens do Brasil, Shorts nem diretos. | Não |
 | **Canais e playlists acrescentados por ti** | Os canais ou playlists do YouTube que tu escolheres. Entram os **200 vídeos mais recentes** de cada um, sem Shorts (vídeos com 1 minuto ou menos), sem diretos e sem os vídeos que o autor não deixa ver fora do YouTube. | Sim, a [chave da API do YouTube](#chave-da-api-do-youtube) |
 
-Da lista do Canal Bué entram só os vídeos **já verificados por uma pessoa** da equipa deles; os que ainda estão em
-avaliação ou que eles retiraram ficam de fora.
+Da Lista TealcAvalon entram só os vídeos **já verificados por uma pessoa**; os que ainda estão em avaliação ou que
+foram retirados ficam de fora. A lista acompanha as alterações feitas no Canal Bué: os vídeos novos entram e os
+retirados saem na atualização seguinte (ver [Atualizar](#atualizar)).
 
 > ⚠️ Nos canais que acrescentas, a app **não consegue confirmar a língua**. Antes de acrescentar um canal, vê se
 > é mesmo em português de Portugal.
@@ -30,10 +31,10 @@ avaliação ou que eles retiraram ficam de fora.
 
 Tudo se configura na área dos pais → menu **▶️ YouTube**.
 
-### Lista do Canal Bué
+### Lista TealcAvalon
 
-Liga o interruptor **«Lista do Canal Bué»**. A app descarrega logo a lista (são alguns MB) e o separador
-**▶️ YouTube** aparece no ecrã inicial.
+O interruptor **«Lista TealcAvalon»** vem **ligado**. Na primeira abertura a app descarrega a lista (são alguns MB).
+Se o desligares (e não houver canais acrescentados por ti), o separador **▶️ YouTube** deixa de aparecer.
 
 ### Acrescentar canais e playlists
 

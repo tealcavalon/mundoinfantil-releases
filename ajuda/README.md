@@ -24,7 +24,7 @@ primeira vez, começa pelos **Primeiros passos**.
 3. [Ecrã inicial](ecra-inicial.md): separadores, «Continuar a ver», pesquisa, botões do topo.
 4. [Leitor de filmes e séries](leitor.md): gestos, botões, áudio e legendas, luminosidade.
 5. [Ao Vivo: canais](ao-vivo.md): configurar a lista M3U, as categorias, o EPG e o leitor de canais.
-6. [YouTube](youtube.md): vídeos do YouTube em português de Portugal (lista do Canal Bué e canais escolhidos por ti).
+6. [YouTube](youtube.md): vídeos do YouTube em português de Portugal (Lista TealcAvalon e canais escolhidos por ti).
 7. [Secção Pais](seccao-pais.md): filmes e séries só para adultos, protegidos com PIN.
 8. [Tempo diário](tempo-diario.md): o que acontece quando o tempo acaba e como dar mais.
 
@@ -35,7 +35,7 @@ primeira vez, começa pelos **Primeiros passos**.
 12. [📁 Pastas](pastas.md): escolher, criar e remover pastas, cartão SD e pen USB.
 13. [🎞️ Biblioteca](biblioteca.md): atualizar e voltar a pedir a informação.
 14. [📡 Ao Vivo (definições)](ao-vivo.md#definições-área-dos-pais---ao-vivo)
-15. [▶️ YouTube (definições)](youtube.md#configurar-na-área-dos-pais): lista do Canal Bué, canais, chave da API.
+15. [▶️ YouTube (definições)](youtube.md#configurar-na-área-dos-pais): Lista TealcAvalon, canais, chave da API.
 16. [🌐 TMDB](tmdb.md): chave, línguas e o que fazer quando um filme não é reconhecido.
 17. [👧 Perfis](perfis.md): perfis, avatares, limite diário, limpar o que já viu.
 18. [🎨 Aparência](aparencia.md): tema claro, escuro ou automático.
