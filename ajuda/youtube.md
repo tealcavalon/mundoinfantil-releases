@@ -17,11 +17,11 @@ Há duas fontes, e podem usar-se as duas ao mesmo tempo:
 
 | Fonte | O que é | Precisa de chave? |
 |---|---|---|
-| **Lista TealcAvalon** (ligada por defeito) | Milhares de desenhos animados e canções em português de Portugal, de centenas de canais, escolhidos à mão. Curadoria do [Canal Bué](https://canalbue.pt/), usada com autorização. Não entram dobragens do Brasil, Shorts nem diretos. | Não |
+| **Lista TealcAvalon** (ligada por defeito) | Milhares de desenhos animados e canções em português de Portugal, de centenas de canais, escolhidos à mão. Não entram dobragens do Brasil, Shorts nem diretos. | Não |
 | **Canais e playlists acrescentados por ti** | Os canais ou playlists do YouTube que tu escolheres. Entram os **200 vídeos mais recentes** de cada um, sem Shorts (vídeos com 1 minuto ou menos), sem diretos e sem os vídeos que o autor não deixa ver fora do YouTube. | Sim, a [chave da API do YouTube](#chave-da-api-do-youtube) |
 
 Da Lista TealcAvalon entram só os vídeos **já verificados por uma pessoa**; os que ainda estão em avaliação ou que
-foram retirados ficam de fora. A lista acompanha as alterações feitas no Canal Bué: os vídeos novos entram e os
+foram retirados ficam de fora. A lista é atualizada regularmente: os vídeos novos entram e os
 retirados saem na atualização seguinte (ver [Atualizar](#atualizar)).
 
 > ⚠️ Nos canais que acrescentas, a app **não consegue confirmar a língua**. Antes de acrescentar um canal, vê se
@@ -81,6 +81,10 @@ O limite gratuito da Google (10 000 unidades por dia) chega bem: atualizar um ca
 
 * Abre em ecrã inteiro e o vídeo começa logo. Os botões do leitor (pausa, avançar, legendas) são os do YouTube.
 * **←** (canto de cima, à esquerda) ou o botão Voltar do aparelho: volta à lista.
+* **︿ Mais vídeos** (canto de cima, à direita): abre em baixo o painel com **os vídeos do mesmo canal**, numa fila
+  que desliza para o lado, com o vídeo atual destacado («▶ A ver agora»), como nos filmes e séries. Toca num vídeo para
+  o ver. O painel fecha com um toque fora dele, com o botão Voltar ou sozinho ao fim de 3 segundos sem toques.
+* Se a criança tocar numa sugestão do próprio YouTube que **não está na lista**, a app volta ao vídeo que estava a dar.
 * **Quando um vídeo acaba**, passa ao **vídeo seguinte do mesmo canal**, com **5 segundos** para cancelar
   («Cancelar»; «▶ Ver já» passa logo). No último vídeo do canal aparece «Acabaram os vídeos deste canal».
 * Se a app for para segundo plano, o vídeo pausa.
