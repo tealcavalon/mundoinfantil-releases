@@ -95,6 +95,11 @@ O limite gratuito da Google (10 000 unidades por dia) chega bem: atualizar um ca
 * **Deslizar o dedo para cima** sobre o vídeo, ou o botão **︿ Mais vídeos** (canto de cima, à direita): abre em baixo o painel com **os vídeos do mesmo canal**, numa fila
   que desliza para o lado, com o vídeo atual destacado («▶ A ver agora»), como nos filmes e séries. Toca num vídeo para
   o ver. O painel fecha a deslizar para baixo, com um toque fora dele, com o botão Voltar ou sozinho ao fim de 3 segundos sem toques.
+* **🔍 Procurar** (canto de cima, à direita, ao lado de «Mais vídeos»): abre o painel de baixo com a caixa de pesquisa
+  pronta a escrever. A pesquisa procura **em todos os vídeos da lista** (pelo título e pelo nome do canal) e os
+  resultados aparecem na fila, com o nome do canal por baixo. Toca num para o ver. A caixa de pesquisa também está no
+  painel «Mais vídeos». Enquanto se escreve ou há texto na pesquisa, o painel não fecha sozinho; ao fechá-lo, a
+  pesquisa é limpa.
 * Se a criança tocar numa sugestão do próprio YouTube que **não está na lista**, a app volta ao vídeo que estava a dar.
 * **Quando um vídeo acaba**, passa ao **vídeo seguinte do mesmo canal**, com **5 segundos** para cancelar
   («Cancelar»; «▶ Ver já» passa logo). No último vídeo do canal aparece «Acabaram os vídeos deste canal».
