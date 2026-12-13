@@ -18,7 +18,7 @@ seletor de pastas e as definições do Android. Volta a ligar-se quando sais.
 
 | Menu | Para quê | Ajuda |
 |---|---|---|
-| ⬇️ Adicionar vídeos | Receber vídeos por Wi-Fi a partir do computador, ou descarregar torrents | [Wi-Fi](adicionar-wifi.md) · [Torrent](adicionar-torrent.md) |
+| ⬇️ Adicionar vídeos | Receber vídeos por Wi-Fi a partir do computador, descarregar torrents ou filmes e séries da lista IPTV | [Wi-Fi](adicionar-wifi.md) · [Torrent](adicionar-torrent.md) · [IPTV](adicionar-iptv.md) |
 | 📁 Pastas | Escolher, criar e remover as pastas dos vídeos | [Pastas](pastas.md) |
 | 🎞️ Biblioteca | Contagem dos vídeos, atualizar, pedir tudo outra vez ao TMDB | [Biblioteca](biblioteca.md) |
 | 📡 Ao Vivo | Link da lista de canais, pré-buffer, categorias | [Ao Vivo](ao-vivo.md) |

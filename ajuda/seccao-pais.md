@@ -25,7 +25,8 @@ organizados como os das crianças (ver [Organizar pastas](organizar-pastas.md)):
   e `Series`) fica na secção Pais.
 * Para enviar vídeos diretamente para lá:
   * **Wi-Fi:** marca «🔒 Para a secção Pais» na página do computador ([Wi-Fi](adicionar-wifi.md));
-  * **torrent:** liga «🔒 Para a secção Pais» no ecrã de revisão ([Torrent](adicionar-torrent.md)).
+  * **torrent:** liga «🔒 Para a secção Pais» no ecrã de revisão ([Torrent](adicionar-torrent.md));
+  * **lista IPTV:** responde «Sim, só adultos» quando a app pergunta ([Lista IPTV](adicionar-iptv.md)).
 * Depois de copiar por cabo, carrega em 🔄.
 
 ## Como se usa

@@ -32,19 +32,20 @@ primeira vez, começa pelos **Primeiros passos**.
 9. [Visão geral da área dos pais](area-dos-pais.md)
 10. [⬇️ Adicionar vídeos: Wi-Fi](adicionar-wifi.md): enviar vídeos do computador pelo browser.
 11. [⬇️ Adicionar vídeos: torrent](adicionar-torrent.md): ficheiros .torrent, links, MEGA e magnet.
-12. [📁 Pastas](pastas.md): escolher, criar e remover pastas, cartão SD e pen USB.
-13. [🎞️ Biblioteca](biblioteca.md): atualizar e voltar a pedir a informação.
-14. [📡 Ao Vivo (definições)](ao-vivo.md#definições-área-dos-pais---ao-vivo)
-15. [▶️ YouTube (definições)](youtube.md#configurar-na-área-dos-pais): Lista TealcAvalon, canais, chave da API.
-16. [🌐 TMDB](tmdb.md): chave, línguas e o que fazer quando um filme não é reconhecido.
-17. [👧 Perfis](perfis.md): perfis, avatares, limite diário, limpar o que já viu.
-18. [🎨 Aparência](aparencia.md): tema claro, escuro ou automático.
-19. [🔒 Segurança](seguranca.md): PIN e modo quiosque (bloqueio total por ADB).
-20. [⬆️ Atualizações](atualizacoes.md): como a app se atualiza.
-21. [ℹ️ Sobre](sobre.md)
+12. [⬇️ Adicionar vídeos: lista IPTV](adicionar-iptv.md): descarregar filmes e séries da lista do Ao Vivo.
+13. [📁 Pastas](pastas.md): escolher, criar e remover pastas, cartão SD e pen USB.
+14. [🎞️ Biblioteca](biblioteca.md): atualizar e voltar a pedir a informação.
+15. [📡 Ao Vivo (definições)](ao-vivo.md#definições-área-dos-pais---ao-vivo)
+16. [▶️ YouTube (definições)](youtube.md#configurar-na-área-dos-pais): Lista TealcAvalon, canais, chave da API.
+17. [🌐 TMDB](tmdb.md): chave, línguas e o que fazer quando um filme não é reconhecido.
+18. [👧 Perfis](perfis.md): perfis, avatares, limite diário, limpar o que já viu.
+19. [🎨 Aparência](aparencia.md): tema claro, escuro ou automático.
+20. [🔒 Segurança](seguranca.md): PIN e modo quiosque (bloqueio total por ADB).
+21. [⬆️ Atualizações](atualizacoes.md): como a app se atualiza.
+22. [ℹ️ Sobre](sobre.md)
 
 ### Problemas
-22. [Perguntas frequentes e resolução de problemas](problemas.md)
+23. [Perguntas frequentes e resolução de problemas](problemas.md)
 
 ## Resumo rápido da configuração
 
