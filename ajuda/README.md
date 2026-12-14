@@ -23,7 +23,7 @@ primeira vez, começa pelos **Primeiros passos**.
 ### O que as crianças veem
 3. [Ecrã inicial](ecra-inicial.md): separadores, «Continuar a ver», pesquisa, botões do topo.
 4. [Leitor de filmes e séries](leitor.md): gestos, botões, áudio e legendas, luminosidade.
-5. [Ao Vivo: canais](ao-vivo.md): configurar a lista M3U, as categorias, o EPG e o leitor de canais.
+5. [Ao Vivo: canais](ao-vivo.md): login Xtream/XUI ou lista M3U, as categorias, o EPG e o leitor de canais.
 6. [YouTube](youtube.md): vídeos do YouTube em português de Portugal (Lista TealcAvalon e canais escolhidos por ti).
 7. [Secção Pais](seccao-pais.md): filmes e séries só para adultos, protegidos com PIN.
 8. [Tempo diário](tempo-diario.md): o que acontece quando o tempo acaba e como dar mais.

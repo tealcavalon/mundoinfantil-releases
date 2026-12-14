@@ -9,7 +9,7 @@ da app. Depois de descarregados, veem-se como os outros vídeos, sem precisar de
 
 ## Antes de começar
 
-* Põe o link da lista em **📡 Ao Vivo** na área dos pais ([Ao Vivo](ao-vivo.md)).
+* Entra com o login do servidor ou põe o link da lista em **📡 Ao Vivo** na área dos pais ([Ao Vivo](ao-vivo.md)).
 * A pasta da biblioteca tem de ter sido escolhida com **«Escolher ou criar pasta»** em [Pastas](pastas.md).
 * Os downloads **só usam Wi-Fi**. Sem Wi-Fi ficam em pausa e continuam sozinhos quando o Wi-Fi voltar.
 
@@ -18,7 +18,7 @@ da app. Depois de descarregados, veem-se como os outros vídeos, sem precisar de
 Área dos pais → **⬇️ Adicionar vídeos → «Da lista IPTV»**. Há três separadores: **🎬 Filmes**, **📺 Séries** e
 **⬇️ Downloads**.
 
-Se o link for de um servidor Xtream Codes / XUI (`…/get.php?username=…&password=…`), a app usa a API do servidor:
+Com o login Xtream / XUI (ou um link `…/get.php?username=…&password=…` de um servidor desses), a app usa a API do servidor:
 tem capas, anos e temporadas organizadas. Com outra lista M3U, a app usa as entradas de filmes e episódios da lista
 (os episódios são agrupados pelo nome, por exemplo `Bluey S01 E02`).
 

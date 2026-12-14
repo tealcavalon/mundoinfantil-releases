@@ -3,11 +3,31 @@
 [← Índice](README.md)
 
 O separador **📡 Ao Vivo** mostra canais de TV a partir de uma **lista M3U**, por exemplo de um servidor IPTV
-(Xtream Codes, XUI.one…). Só aparece no ecrã inicial **depois de pores o link** da lista na área dos pais.
+(Xtream Codes, XUI.one…). Só aparece no ecrã inicial **depois de entrares com o login do servidor ou pores o link** da lista na área dos pais.
 
 ## Definições (área dos pais → 📡 Ao Vivo)
 
-### 1. Link da lista
+### 1. Login ou link da lista
+
+Há duas formas de ligar a app ao serviço IPTV. Escolhe uma nos botões do topo.
+
+#### 🔑 Login Xtream / XUI (recomendado para servidores Xtream Codes, XUI.ONE…)
+
+1. Preenche **Servidor** (por exemplo `http://dominio.pt:8080`; se não escreveres `http://`, a app junta-o),
+   **Utilizador** e **Palavra-passe**. «Mostrar» deixa ver a palavra-passe.
+2. Carrega em **«Entrar e guardar»**. A app testa o login no servidor e só guarda se o servidor o aceitar.
+   Se não aceitar, aparece «Utilizador ou palavra-passe errados» ou o erro de ligação.
+3. Com o login guardado, a app mostra o **estado da conta**, sempre que abres esta página:
+   * ✅ ativa, ou ⚠️ expirada, bloqueada ou desativada (e «teste», se for uma conta de teste);
+   * a **data de expiração** («nunca», se não expirar);
+   * as **ligações** em uso e as permitidas. Com só 1 ligação, ver um canal e descarregar
+     [filmes e séries da lista IPTV](adicionar-iptv.md) ao mesmo tempo pode falhar.
+4. **«Testar ligação»** volta a pedir o estado da conta.
+
+Com o login, a app pede a lista de canais ao servidor (`get.php`); se o servidor não deixar descarregar a lista,
+vai buscar os canais pela API (`player_api.php`). O guia vem de `xmltv.php` e os filmes e séries também usam a API.
+
+#### 🔗 Link M3U
 
 1. Cola o link no campo **«Link da lista M3U»** e carrega em **«Guardar»**. A app descarrega logo a lista.
 2. Formatos aceites:
@@ -17,19 +37,21 @@ O separador **📡 Ao Vivo** mostra canais de TV a partir de uma **lista M3U**, 
    * qualquer outro link que devolva uma lista `#EXTM3U`.
 3. Num servidor **Xtream / XUI**, se o link não devolver uma lista M3U (por exemplo, se colares só o link do
    painel com o utilizador e a palavra-passe), a app reconhece o utilizador e a palavra-passe e pede ela a
-   lista com `get.php?…&type=m3u_plus&output=hls`.
+   lista com `get.php?…&type=m3u_plus&output=hls`, ou os canais pela API.
 4. Os links `http://` (sem «s») são aceites, o que é comum nos servidores IPTV.
 
 Outros botões:
 
 * **«Atualizar canais»**: descarrega outra vez a lista e o guia.
-* **«Remover link»**: apaga o link, a lista e o guia. O separador Ao Vivo desaparece.
+* **«Remover link»** (ou **«Terminar sessão»**, com login): apaga o link ou o login, a lista e o guia. O
+  separador Ao Vivo desaparece.
 
 Por baixo aparece o resultado, por exemplo «1234 canais · guia de programação de 210 canais», ou o erro.
 Sem internet, aparece «Sem ligação; a usar a última lista guardada».
 
 > **Só entram os canais ao vivo.** Os filmes e as séries que vêm na mesma lista (links `/movie/` e
-> `/series/`, ou ficheiros `.mp4`/`.mkv`) são ignorados.
+> `/series/`, ou ficheiros `.mp4`/`.mkv`) não aparecem aqui: descarregam-se em
+> [Filmes e séries da lista IPTV](adicionar-iptv.md).
 
 ### 2. Pré-buffer dos canais
 
